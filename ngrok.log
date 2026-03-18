@@ -1,0 +1,134 @@
+t=2026-03-15T12:36:13+0530 lvl=info msg="no configuration paths supplied"
+t=2026-03-15T12:36:13+0530 lvl=info msg="using configuration at default config path" path=C:\\Users\\ashwa\\AppData\\Local\\ngrok\\ngrok.yml
+t=2026-03-15T12:36:13+0530 lvl=info msg="open config file" path=C:\\Users\\ashwa\\AppData\\Local\\ngrok\\ngrok.yml err=nil
+t=2026-03-15T12:36:13+0530 lvl=info msg="FIPS 140 mode" enabled=false
+t=2026-03-15T12:36:13+0530 lvl=info msg="starting web service" obj=web addr=127.0.0.1:4040 allow_hosts=[]
+t=2026-03-15T12:36:13+0530 lvl=info msg="client session established" obj=tunnels.session
+t=2026-03-15T12:36:13+0530 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2026-03-15T12:36:14+0530 lvl=info msg="started tunnel" obj=tunnels name=command_line addr=http://localhost:8000 url=https://soppy-pamela-imprescriptible.ngrok-free.dev
+t=2026-03-15T12:37:35+0530 lvl=info msg="join connections" obj=join id=244ffaa44628 l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:310e:18a:84be:1f4d]:56751
+t=2026-03-15T12:37:35+0530 lvl=info msg="join connections" obj=join id=1aa954c72d59 l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:310e:18a:84be:1f4d]:56751
+t=2026-03-15T12:37:35+0530 lvl=info msg="join connections" obj=join id=cf9598e2fee0 l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:310e:18a:84be:1f4d]:56751
+t=2026-03-15T12:37:35+0530 lvl=info msg="join connections" obj=join id=bd8ce7f43283 l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:310e:18a:84be:1f4d]:56751
+t=2026-03-15T12:37:35+0530 lvl=info msg="join connections" obj=join id=603f68765f55 l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:310e:18a:84be:1f4d]:56751
+t=2026-03-15T12:37:36+0530 lvl=info msg="join connections" obj=join id=11928a0da4ed l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:310e:18a:84be:1f4d]:56751
+t=2026-03-15T12:37:36+0530 lvl=info msg="join connections" obj=join id=d1b5b200e1c1 l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:310e:18a:84be:1f4d]:56751
+t=2026-03-15T12:37:36+0530 lvl=info msg="join connections" obj=join id=23d6a378b701 l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:310e:18a:84be:1f4d]:56751
+t=2026-03-15T12:37:36+0530 lvl=info msg="join connections" obj=join id=1b088f92710c l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:310e:18a:84be:1f4d]:56751
+t=2026-03-15T12:37:36+0530 lvl=info msg="join connections" obj=join id=baf5c23c9a6f l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:310e:18a:84be:1f4d]:56751
+t=2026-03-15T12:37:46+0530 lvl=info msg="join connections" obj=join id=133bd6974b6b l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:310e:18a:84be:1f4d]:56751
+t=2026-03-15T12:38:17+0530 lvl=info msg="join connections" obj=join id=80a1504c0bd9 l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:310e:18a:84be:1f4d]:61172
+t=2026-03-15T12:38:52+0530 lvl=info msg="join connections" obj=join id=d24f60f04383 l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:8000::]:36324
+t=2026-03-15T12:38:52+0530 lvl=info msg="join connections" obj=join id=9555491282dd l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:8000::]:36324
+t=2026-03-15T12:38:52+0530 lvl=info msg="join connections" obj=join id=ed887d1bb863 l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:8000::]:36324
+t=2026-03-15T12:38:52+0530 lvl=info msg="join connections" obj=join id=279ca442d512 l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:8000::]:36324
+t=2026-03-15T12:38:52+0530 lvl=info msg="join connections" obj=join id=b5b17c2fdbe0 l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:8000::]:36324
+t=2026-03-15T12:38:53+0530 lvl=info msg="join connections" obj=join id=9c6f86c0fb02 l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:8000::]:36324
+t=2026-03-15T12:38:53+0530 lvl=info msg="join connections" obj=join id=d474265588fe l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:8000::]:36324
+t=2026-03-15T12:38:53+0530 lvl=info msg="join connections" obj=join id=a8d56ef1e2ff l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:8000::]:36324
+t=2026-03-15T12:38:53+0530 lvl=info msg="join connections" obj=join id=4c66f02e6ac2 l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:8000::]:36324
+t=2026-03-15T12:38:53+0530 lvl=info msg="join connections" obj=join id=4c897cf67e6c l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:8000::]:36324
+t=2026-03-15T12:39:19+0530 lvl=info msg="join connections" obj=join id=5b3cec9f7d20 l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:8000::]:36324
+t=2026-03-15T12:39:20+0530 lvl=info msg="join connections" obj=join id=085429ea6e8e l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:8000::]:36324
+t=2026-03-15T12:39:20+0530 lvl=info msg="join connections" obj=join id=f0873976a0ee l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:8000::]:36324
+t=2026-03-15T12:39:20+0530 lvl=info msg="join connections" obj=join id=172036d12fcf l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:8000::]:36324
+t=2026-03-15T12:39:20+0530 lvl=info msg="join connections" obj=join id=8616d934b063 l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:8000::]:36324
+t=2026-03-15T12:40:16+0530 lvl=info msg="join connections" obj=join id=f5233690e20a l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:8000::]:36324
+t=2026-03-15T12:40:17+0530 lvl=info msg="join connections" obj=join id=603faf7950e1 l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:8000::]:36324
+t=2026-03-15T12:40:17+0530 lvl=info msg="join connections" obj=join id=0b08383c12f4 l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:8000::]:36324
+t=2026-03-15T12:40:17+0530 lvl=info msg="join connections" obj=join id=fab79894a345 l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:8000::]:36324
+t=2026-03-15T12:40:17+0530 lvl=info msg="join connections" obj=join id=7d58bc87281d l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:8000::]:36324
+t=2026-03-15T12:40:32+0530 lvl=info msg="join connections" obj=join id=a8eee412475c l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:8000::]:36324
+t=2026-03-15T12:40:32+0530 lvl=info msg="join connections" obj=join id=0087f3bf3146 l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:8000::]:36324
+t=2026-03-15T12:49:26+0530 lvl=info msg="join connections" obj=join id=46c28ed97ce4 l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:310e:18a:84be:1f4d]:56252
+t=2026-03-15T12:49:36+0530 lvl=info msg="join connections" obj=join id=61ab685c8f77 l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:8000::]:46518
+t=2026-03-15T12:49:37+0530 lvl=info msg="join connections" obj=join id=292f9efef141 l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:8000::]:46534
+t=2026-03-15T12:49:37+0530 lvl=info msg="join connections" obj=join id=11482998a491 l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:8000::]:46534
+t=2026-03-15T12:49:37+0530 lvl=info msg="join connections" obj=join id=663de56ea79e l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:8000::]:46534
+t=2026-03-15T12:49:38+0530 lvl=info msg="join connections" obj=join id=f34166fe1da9 l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:8000::]:46534
+t=2026-03-15T12:49:38+0530 lvl=info msg="join connections" obj=join id=1ab2b5693194 l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:8000::]:46534
+t=2026-03-15T12:49:38+0530 lvl=info msg="join connections" obj=join id=3501d37f6d2f l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:8000::]:46534
+t=2026-03-15T12:49:54+0530 lvl=info msg="join connections" obj=join id=d1c317e32173 l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:8000::]:46534
+t=2026-03-15T12:49:54+0530 lvl=info msg="join connections" obj=join id=dfa3f67cce8d l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:8000::]:46534
+t=2026-03-15T12:49:55+0530 lvl=info msg="join connections" obj=join id=6c36b5ec9c10 l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:8000::]:46534
+t=2026-03-15T12:49:55+0530 lvl=info msg="join connections" obj=join id=de5205e3732c l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:8000::]:46534
+t=2026-03-15T12:49:55+0530 lvl=info msg="join connections" obj=join id=73a99fd1d9d9 l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:8000::]:46534
+t=2026-03-15T12:49:55+0530 lvl=info msg="join connections" obj=join id=2c8ac513153e l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:8000::]:46534
+t=2026-03-15T12:51:29+0530 lvl=info msg="join connections" obj=join id=02d0a65c3f5c l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:8000::]:46534
+t=2026-03-15T12:51:31+0530 lvl=info msg="join connections" obj=join id=72276a906075 l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:8000::]:46534
+t=2026-03-15T12:52:01+0530 lvl=info msg="join connections" obj=join id=f7a248de3987 l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:8000::]:46534
+t=2026-03-15T12:52:02+0530 lvl=info msg="join connections" obj=join id=9f4beaa8309f l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:8000::]:46534
+t=2026-03-15T12:52:02+0530 lvl=info msg="join connections" obj=join id=4d7f53630584 l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:8000::]:46534
+t=2026-03-15T12:52:02+0530 lvl=info msg="join connections" obj=join id=d538382ed466 l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:8000::]:46534
+t=2026-03-15T12:52:02+0530 lvl=info msg="join connections" obj=join id=223fea4503a6 l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:8000::]:46534
+t=2026-03-15T12:52:02+0530 lvl=info msg="join connections" obj=join id=59388efa96cf l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:8000::]:46534
+t=2026-03-15T13:04:06+0530 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=3311c53ec874 clientid=2aae98011ed4d0917aefc92eb6e15340
+t=2026-03-15T13:04:06+0530 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c6d024399040 err="write tcp [2409:40f4:3c:78e9:310e:18a:84be:1f4d]:58192->[2406:da1a:e91:9300:d4f4:8948:9d02:5408]:443: wsasend: An existing connection was forcibly closed by the remote host."
+t=2026-03-15T13:04:07+0530 lvl=info msg="client session established" obj=tunnels.session
+t=2026-03-15T13:04:07+0530 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2026-03-15T13:04:13+0530 lvl=info msg="join connections" obj=join id=5217ab3d2d4a l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:310e:18a:84be:1f4d]:49834
+t=2026-03-15T13:04:13+0530 lvl=info msg="join connections" obj=join id=85f060f642bb l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:310e:18a:84be:1f4d]:49834
+t=2026-03-15T13:05:42+0530 lvl=info msg="join connections" obj=join id=c444cb0f21d0 l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:310e:18a:84be:1f4d]:49834
+t=2026-03-15T13:07:18+0530 lvl=info msg="join connections" obj=join id=5be6e8cd0d90 l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:310e:18a:84be:1f4d]:64037
+t=2026-03-15T13:07:18+0530 lvl=info msg="join connections" obj=join id=83a01ea73091 l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:310e:18a:84be:1f4d]:64037
+t=2026-03-15T13:29:09+0530 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=ec947e9161c6 clientid=2aae98011ed4d0917aefc92eb6e15340
+t=2026-03-15T13:29:09+0530 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c6d024399040 err="write tcp [2409:40f4:3c:78e9:310e:18a:84be:1f4d]:65100->[2406:da1a:e91:9302:5f2c:118e:bcf2:c8bb]:443: wsasend: An existing connection was forcibly closed by the remote host."
+t=2026-03-15T13:29:09+0530 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: no such host"
+t=2026-03-15T13:29:09+0530 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: no such host"
+t=2026-03-15T13:29:11+0530 lvl=info msg="client session established" obj=tunnels.session
+t=2026-03-15T13:29:11+0530 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2026-03-15T13:29:45+0530 lvl=info msg="join connections" obj=join id=03c6cf57a757 l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:310e:18a:84be:1f4d]:57529
+t=2026-03-15T13:29:49+0530 lvl=info msg="join connections" obj=join id=a4c37639aa62 l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:310e:18a:84be:1f4d]:57452
+t=2026-03-15T13:29:50+0530 lvl=info msg="join connections" obj=join id=72bfa800ab85 l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:310e:18a:84be:1f4d]:57452
+t=2026-03-15T13:29:50+0530 lvl=info msg="join connections" obj=join id=c4156c071169 l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:310e:18a:84be:1f4d]:57452
+t=2026-03-15T13:29:50+0530 lvl=info msg="join connections" obj=join id=2b23101b36e8 l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:310e:18a:84be:1f4d]:57452
+t=2026-03-15T13:29:50+0530 lvl=info msg="join connections" obj=join id=64936ba79342 l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:310e:18a:84be:1f4d]:57452
+t=2026-03-15T13:29:50+0530 lvl=info msg="join connections" obj=join id=ca7037729b29 l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:310e:18a:84be:1f4d]:57452
+t=2026-03-15T13:29:59+0530 lvl=info msg="join connections" obj=join id=8f974ed678c6 l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:8000::]:34040
+t=2026-03-15T13:29:59+0530 lvl=info msg="join connections" obj=join id=20cbce5721ca l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:8000::]:34046
+t=2026-03-15T13:29:59+0530 lvl=info msg="join connections" obj=join id=509d42f2e2ff l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:8000::]:34046
+t=2026-03-15T13:29:59+0530 lvl=info msg="join connections" obj=join id=287b675d80eb l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:8000::]:34046
+t=2026-03-15T13:30:00+0530 lvl=info msg="join connections" obj=join id=a25ec49d56e4 l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:8000::]:34046
+t=2026-03-15T13:30:00+0530 lvl=info msg="join connections" obj=join id=c98abfacc137 l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:8000::]:34046
+t=2026-03-15T13:30:00+0530 lvl=info msg="join connections" obj=join id=2a226b08e46b l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:8000::]:34046
+t=2026-03-15T13:33:45+0530 lvl=info msg="join connections" obj=join id=45740a575a62 l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:310e:18a:84be:1f4d]:57452
+t=2026-03-15T13:33:46+0530 lvl=info msg="join connections" obj=join id=a35610ab242a l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:310e:18a:84be:1f4d]:57452
+t=2026-03-15T13:33:46+0530 lvl=info msg="join connections" obj=join id=0d958e50cd84 l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:310e:18a:84be:1f4d]:57452
+t=2026-03-15T13:33:46+0530 lvl=info msg="join connections" obj=join id=55397a175fb6 l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:310e:18a:84be:1f4d]:57452
+t=2026-03-15T13:33:46+0530 lvl=info msg="join connections" obj=join id=b509ad11c7fe l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:310e:18a:84be:1f4d]:57452
+t=2026-03-15T13:33:46+0530 lvl=info msg="join connections" obj=join id=9a43e0a88863 l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:310e:18a:84be:1f4d]:57452
+t=2026-03-15T13:33:51+0530 lvl=info msg="join connections" obj=join id=795946351786 l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:310e:18a:84be:1f4d]:57452
+t=2026-03-15T13:33:51+0530 lvl=info msg="join connections" obj=join id=356f87f83d33 l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:310e:18a:84be:1f4d]:57452
+t=2026-03-15T13:38:38+0530 lvl=info msg="join connections" obj=join id=511ea6175772 l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:310e:18a:84be:1f4d]:61379
+t=2026-03-15T13:38:39+0530 lvl=info msg="join connections" obj=join id=4b0d8ee40b76 l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:310e:18a:84be:1f4d]:61379
+t=2026-03-15T13:38:39+0530 lvl=info msg="join connections" obj=join id=a2f414ca4eae l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:310e:18a:84be:1f4d]:61379
+t=2026-03-15T13:38:39+0530 lvl=info msg="join connections" obj=join id=def29e3837dd l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:310e:18a:84be:1f4d]:61379
+t=2026-03-15T13:38:39+0530 lvl=info msg="join connections" obj=join id=e42a6b632bc4 l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:310e:18a:84be:1f4d]:61379
+t=2026-03-15T13:38:39+0530 lvl=info msg="join connections" obj=join id=4f0b91b084a7 l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:310e:18a:84be:1f4d]:61379
+t=2026-03-15T13:47:26+0530 lvl=info msg="join connections" obj=join id=85ef0dd7e868 l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:310e:18a:84be:1f4d]:52471
+t=2026-03-15T13:47:27+0530 lvl=info msg="join connections" obj=join id=3dd80e9a7379 l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:310e:18a:84be:1f4d]:52471
+t=2026-03-15T13:47:27+0530 lvl=info msg="join connections" obj=join id=fa1eaa17c3c0 l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:310e:18a:84be:1f4d]:52471
+t=2026-03-15T13:47:27+0530 lvl=info msg="join connections" obj=join id=ad3c10f929a3 l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:310e:18a:84be:1f4d]:52471
+t=2026-03-15T13:47:27+0530 lvl=info msg="join connections" obj=join id=6be6f60a2071 l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:310e:18a:84be:1f4d]:52471
+t=2026-03-15T13:47:59+0530 lvl=info msg="join connections" obj=join id=8b77abe2de91 l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:8000::]:47810
+t=2026-03-15T13:48:01+0530 lvl=info msg="join connections" obj=join id=9ad9ebf5991a l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:8000::]:47810
+t=2026-03-15T13:48:01+0530 lvl=info msg="join connections" obj=join id=45d4ba3af04c l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:8000::]:47810
+t=2026-03-15T13:48:01+0530 lvl=info msg="join connections" obj=join id=d4670c535582 l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:8000::]:47810
+t=2026-03-15T13:48:01+0530 lvl=info msg="join connections" obj=join id=e84d1dc4277a l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:8000::]:47810
+t=2026-03-15T13:52:35+0530 lvl=info msg="join connections" obj=join id=55f4fc50d5a3 l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:310e:18a:84be:1f4d]:52471
+t=2026-03-15T13:52:36+0530 lvl=info msg="join connections" obj=join id=70505f3c52ae l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:310e:18a:84be:1f4d]:52471
+t=2026-03-15T13:52:36+0530 lvl=info msg="join connections" obj=join id=dca53501ec6b l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:310e:18a:84be:1f4d]:52471
+t=2026-03-15T13:52:36+0530 lvl=info msg="join connections" obj=join id=9aa77b5accc7 l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:310e:18a:84be:1f4d]:52471
+t=2026-03-15T13:52:36+0530 lvl=info msg="join connections" obj=join id=66ba61fec834 l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:310e:18a:84be:1f4d]:52471
+t=2026-03-15T13:52:36+0530 lvl=info msg="join connections" obj=join id=4efbf137b0bf l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:310e:18a:84be:1f4d]:52471
+t=2026-03-15T14:07:40+0530 lvl=info msg="join connections" obj=join id=7810e52097c3 l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:8000::]:41750
+t=2026-03-15T14:07:40+0530 lvl=info msg="join connections" obj=join id=1325cc6a891b l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:8000::]:41750
+t=2026-03-15T14:07:41+0530 lvl=info msg="join connections" obj=join id=daa16db300ae l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:8000::]:41752
+t=2026-03-15T14:07:41+0530 lvl=info msg="join connections" obj=join id=cf6414d02a2d l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:8000::]:41752
+t=2026-03-15T14:07:41+0530 lvl=info msg="join connections" obj=join id=439bccb22295 l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:8000::]:41752
+t=2026-03-15T14:07:41+0530 lvl=info msg="join connections" obj=join id=5241d0b1b67a l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:8000::]:41752
+t=2026-03-15T14:07:41+0530 lvl=info msg="join connections" obj=join id=0d8910638e79 l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:8000::]:41752
+t=2026-03-15T14:08:23+0530 lvl=info msg="join connections" obj=join id=7b866ae605cd l=127.0.0.1:8000 r=[2409:40f4:3c:78e9:8000::]:41752
+t=2026-03-15T14:26:43+0530 lvl=info msg="received stop request" obj=app stopReq="{err:<nil> restart:false}"
+t=2026-03-15T14:26:43+0530 lvl=info msg="session closing" obj=tunnels.session err=nil
+t=2026-03-15T14:26:43+0530 lvl=info msg="accept failed" obj=tunnels.session obj=csess id=c6d024399040 err="reconnecting session closed"
